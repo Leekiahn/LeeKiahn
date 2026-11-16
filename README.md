@@ -26,14 +26,6 @@
 저는 모르는 문제를 만나면 **끝까지 파고들어 해결하는 과정**을 즐기고, 
 지금도 C++을 공부하며 꾸준히 배우고 있기 때문에 이 포트폴리오도 계속 성장할 것이라고 확신합니다.
 
-
-<br>
-
-## CV :page_facing_up:
-
-- [이력서](https://docs.google.com/document/d/1uxPCsXqL5hqwR8u9WCTCkWsBmGaHTJDUQ0Y8ST4fz3E/edit?usp=sharing)
-- [자기소개서](https://docs.google.com/document/d/1xyPpdqSHFGsqzriSjePfg78zeT5tjW-mO_A5Y12_vIY/edit?usp=sharing)
-
 <br>
 
 ## My projects :video_game:
