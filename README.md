@@ -60,7 +60,7 @@
 
 ## Experiences :office:
  
-**NC QA · Blade&Soul QA팀** · 2026.12.14 – 현재
+**NC QA · Blade&Soul QA팀 계약직** · 2026.12.14 – 현재
 
 
 <br>
