@@ -5,6 +5,7 @@
 - [My projects](#my-projects-video_game)
   - PhikozzLib · Unity 공통 시스템 라이브러리
 - [Experiences](#experiences-office)
+  - NC QA · Blade&Soul QA팀
   - 다락연구소 게임개발팀 팀장
   - KDT 실무형 Unity 게임개발자 양성과정 10기
 - [Skills](#skills-computer)
@@ -59,6 +60,10 @@
 
 ## Experiences :office:
  
+**NC QA · Blade&Soul QA팀** · 2026.12.14 – 현재
+
+<br>
+
 **다락연구소 게임개발팀 팀장** · 2025.10 – 2026.06
 * 팀 프로젝트 / **꿈결 장난감 공방** · 방치형 모바일 경영 게임 개발 (8개월)
   * 기획·개발·아트·QA 역할 분담 및 개발 파이프라인 구성
